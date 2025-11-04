@@ -1,0 +1,173 @@
+/*flex
+flex,flexdirection,gap,align-item,justify-content,flex-wrap
+ grid*/
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ .nav{
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content:left;
+    gap: 2rem;
+    background-color: rgb(44, 45, 45);
+    padding: 1rem;
+   
+ }
+.navbar{
+    text-decoration: none;
+     color: white;
+}
+.navbar:hover{
+    background-color: rgb(44, 45, 45); 
+    border: 1px solid white;
+    padding: 0.5rem;
+}
+.front-img{
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    background-color: gray;
+    
+    gap: 1rem;
+    justify-content:center ;
+   
+    align-items: center;
+}
+.box{
+    height: 22.5rem;
+    width: 22.5rem;
+    background-color:white;
+    margin: 1rem;
+    font-size:2rem;
+    font-weight: 500;
+    padding:5px;
+}
+.box1{
+    display: flex;
+    gap: 1rem;
+     justify-content: space-evenly;
+}
+.box2{
+    display: flex;
+    gap: 1rem;
+     justify-content: space-evenly;
+}
+img{
+    object-fit: cover;
+}
+
+
+/* Footer*/
+.backtotop{
+    background-color: #565959;
+    text-align: center;
+    padding: 1rem;
+    line-height: 1rem;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.foot{
+    display: flex;
+    margin: 1rem;
+    justify-content: space-evenly;
+    line-height: 1.5rem;
+    background-color:#232F3E;
+    margin: 0;
+    padding: 1rem;
+    
+}
+
+.foot-left p{
+    color: white;
+    font-weight: 900;
+    font-size: 1rem;
+}
+
+.foot-left ul{
+list-style-type: none;
+text-decoration: none;
+}
+
+.foot-left a{
+list-style-type: none;
+text-decoration: none;
+color: white;
+font-size: 14px;
+}
+.foot-logo img{
+    height: 4rem;
+    width: 8rem;
+    margin-top: 16px;
+}
+.foot-second{
+    background-color:#232F3E;
+}
+.footer-lang {
+  background-color: #232F3E;
+  text-align: center;
+  padding: 20px;
+}
+
+.lang-select {
+  background-color: #232F3E;
+  color: white;
+  border: 1px solid #848688;
+  padding: 8px 15px;
+  border-radius: 3px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.lang-select:hover {
+  border-color: white;
+}
+.india img{
+    height: 1rem;
+    width: 1rem;
+}
+.india a{
+    text-decoration: none;
+    color: white;
+     border: 1px solid #848688;
+  padding: 8px 15px;
+  border-radius: 3px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.foot-second{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.foot-up{
+    margin: 0;
+}
+.foot-up{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+    color: white;
+    background-color:  #131a22;
+    padding:  2rem;
+}
+.foot-up ul{
+list-style-type: none;
+text-decoration: none;
+}
+.foot-up a{
+    text-decoration: none;
+    color: #999999;
+    font-size: 14px;
+}
